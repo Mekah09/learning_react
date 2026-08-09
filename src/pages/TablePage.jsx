@@ -26,10 +26,10 @@ const TablePage = () => {
           </thead>
           <tbody>
 
-            {user.map((users, index) => (
-              <tr key={index}>
+            {user.map((users) => (
+              <tr key={users.id}>
                 <td>
-                  <NavLink to="/Display"
+                  <NavLink to={`/user/${users.id}`} 
                     style={({ isActive }) => ({
                       color: isActive ? "blue" : "black",
                       fontWeight: isActive ? "bold" : "normal"
