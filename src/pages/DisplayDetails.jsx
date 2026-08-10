@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 const DisplayDetails = () => {
   const { id } = useParams();
@@ -16,6 +17,7 @@ const DisplayDetails = () => {
 
   return (
     <>
+      <Link to="/"> previous </Link>
       <h1>Showing Data that belong to ID {id}</h1>
       <p>Name: {findUser?.name}</p>
       <p>Username: {findUser?.username}</p>

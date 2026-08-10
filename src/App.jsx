@@ -10,11 +10,10 @@ function App() {
     <>
 
     <Routes>
-      {/* <Route path="/" element={<TablePage/>} /> */}
+      <Route path="/" element={<TablePage/>} />
       <Route path="/user/:id" element={<DisplayDetails/>} />  
     </Routes>
 
-    <TablePage/>
     {/* <Stopwatch/> */}
     {/* <Toggle/> */}
       {/* <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-evenly", height: "300px", padding: "20px" }}>
