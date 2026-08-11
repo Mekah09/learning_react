@@ -2,16 +2,20 @@ import { Routes, Route } from 'react-router-dom';
 // import CardProps from "./components/CardProps";
 // import Toggle from "./components/Toggle";
 // import Stopwatch from "./components/Stopwatch";
-import TablePage from "./pages/TablePage";
-import DisplayDetails from "./pages/DisplayDetails"
+// import TablePage from "./pages/TablePage";
+// import DisplayDetails from "./pages/DisplayDetails"
+
+import Product from "./pages/Product";
+import ProductDetails from './pages/ProductDetails';
 
 function App() {
   return (
     <>
 
     <Routes>
-      <Route path="/" element={<TablePage/>} />
-      <Route path="/user/:id" element={<DisplayDetails/>} />  
+      <Route path="/" element={<Product/>} />
+      <Route path="/productdetails" element={<ProductDetails/>} />  
+      <Route path="/productdetails/:id" element={<ProductDetails/>} />  
     </Routes>
 
     {/* <Stopwatch/> */}

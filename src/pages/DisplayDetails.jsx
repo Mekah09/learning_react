@@ -17,7 +17,9 @@ const DisplayDetails = () => {
 
   return (
     <>
-      <Link to="/"> previous </Link>
+      <Link to="/"
+        style={{ textDecoration: "none", color: "black", fontWeight: "bold" }}
+      >⬅ previous </Link>
       <h1>Showing Data that belong to ID {id}</h1>
       <p>Name: {findUser?.name}</p>
       <p>Username: {findUser?.username}</p>
